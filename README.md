@@ -21,7 +21,7 @@
 ### 👨‍💻 About Me
 
 - 🎓 3rd-year B.Tech CSE student @ **Punjab Engineering College, Chandigarh**
-- 🏆 Programmer — **500+ LeetCode problems solved**, **CodeChef 2★**
+- 🏆 Programmer — **800+ DSA problems solved at Leetcode and GeeksForGeeks**, **CodeChef 2★**
 - 🔭 Currently building **GenAI-powered tools & full-stack web apps**
 - 🌱 Currently exploring **LLM workflows, LangChain & RAG pipelines**
 - 💬 Ask me about **React, Node.js, Python, C++, DSA & UI/UX**
